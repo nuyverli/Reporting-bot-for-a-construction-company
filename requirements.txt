@@ -1,0 +1,6 @@
+python-telegram-bot
+pymongo
+python-dotenv
+pytz
+pandas
+openpyxl
